@@ -1,0 +1,4 @@
+# Blender as a Python module needs the Python version its wheel is built for (3.13 for bpy 5.3).
+bpy==5.3.0
+numpy>=2.0
+pillow>=11.0
