@@ -1,0 +1,10 @@
+{
+  "kind": "cpu",
+  "file": "cpu.glb",
+  "about": "Intel Core i5/i7 for socket LGA1151 (8th gen, fits the ASUS Strix Z370-E). Green substrate 37.5 x 37.5 mm with gold pads under it, nickel-plated heat spreader with a printed label, gold triangle in the front-left corner (students align it with the socket's triangle), two notches on the left and right edges.",
+  "size_cm": [3.75, 3.75, 0.44],
+  "tolerance_cm": 0.03,
+  "views": [
+    { "view": "top", "photo": "refs/top.jpg", "crop": null }
+  ]
+}
