@@ -5,6 +5,8 @@ description: Build or remake a realistic 3D model of one computer part for the t
 
 # Model forge loop
 
+Read `tools/model-forge/GUIDE.uk.md` first: the method, photo rules, model rules and the install checklist.
+
 Input: a part kind (a folder name in `tools/model-forge/parts/`, the same as in `src/core/parts.ts`).
 
 1. Setup (once per machine): see `tools/model-forge/README.md`. Check that the forge runs:
