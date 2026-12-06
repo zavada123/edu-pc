@@ -1,0 +1,11 @@
+{
+  "kind": "_template",
+  "file": "_template.glb",
+  "about": "What the real part is (make and model), and anything a builder must keep: where the front is, marks students look for.",
+  "size_cm": [10.0, 5.0, 2.0],
+  "tolerance_cm": 0.1,
+  "views": [
+    { "view": "top", "photo": "refs/top.jpg", "crop": null },
+    { "view": "front", "photo": "refs/front.jpg", "crop": null }
+  ]
+}
