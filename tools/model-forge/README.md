@@ -10,6 +10,9 @@ slots in `src/scene/layout.ts` stay where they are, and we can rebuild it at any
 
 ## Коротко українською
 
+Повний посібник: [GUIDE.uk.md](GUIDE.uk.md).
+
+
 1. Сфотографуйте справжню деталь прямо згори (і, якщо треба, спереду) на однотонному тлі:
    див. `parts/<деталь>/refs/README.md`. Покладіть фото в `parts/<деталь>/refs/`.
 2. Попросіть Claude: «/model-forge cpu». Агент-будівельник пише `parts/cpu/build.py`, агент-рецензент
